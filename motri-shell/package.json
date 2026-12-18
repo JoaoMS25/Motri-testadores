@@ -1,0 +1,14 @@
+{
+  "name": "motri-shell",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Casca Capacitor só para os testadores de IA: abre a Motri publicada (https://app.motri.workers.dev).",
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
+    "@capacitor/ios": "^6.2.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.4"
+  }
+}

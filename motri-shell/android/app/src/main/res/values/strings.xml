@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Motri</string>
+    <string name="title_activity_main">Motri</string>
+    <string name="package_name">pt.motri.app</string>
+    <string name="custom_url_scheme">pt.motri.app</string>
+</resources>

@@ -1,0 +1,9 @@
+{
+  "appId": "pt.motri.app",
+  "appName": "Motri",
+  "webDir": "www",
+  "server": {
+    "url": "https://app.motri.workers.dev",
+    "cleartext": false
+  }
+}
