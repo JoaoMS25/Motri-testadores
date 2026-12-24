@@ -6,7 +6,7 @@ Only the app context and the goal change.
 ## The app
 Mestri (formerly called Motri) is a web app (also wrapped as a phone app) for Physical Education teachers in Portugal.
 A teacher creates classes (turmas), adds students, assesses each sport (matéria) by ticking
-success criteria per level (Introdução / Elementar / Avançado), records FITescola fitness tests,
+success criteria per level (Introdutório / Elementar / Avançado), records FITescola fitness tests,
 and the app computes the term grades (pauta) and makes PDF reports.
 The whole interface is in European Portuguese only. That is expected: do not report
 "the app is not in my language" as an issue. Do report Portuguese text that is cut off,
