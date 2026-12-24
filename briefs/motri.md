@@ -1,10 +1,10 @@
-# Brief: Motri (avaliação em Educação Física, funciona offline, sem conta)
+# Brief: Mestri (avaliação em Educação Física, funciona offline, sem conta)
 
 Read AGENT_BRIEF.md first: its tools, rules and final report all apply.
 Only the app context and the goal change.
 
 ## The app
-Motri is a web app (also wrapped as a phone app) for Physical Education teachers in Portugal.
+Mestri (formerly called Motri) is a web app (also wrapped as a phone app) for Physical Education teachers in Portugal.
 A teacher creates classes (turmas), adds students, assesses each sport (matéria) by ticking
 success criteria per level (Introdução / Elementar / Avançado), records FITescola fitness tests,
 and the app computes the term grades (pauta) and makes PDF reports.
@@ -17,6 +17,10 @@ overlaps, wraps badly, or that a teacher of your persona would not understand.
   The app works fully without an account; every Pro feature is open in this build.
 - Never use "Apagar todos os dados", "Apagar conta" or restore a backup.
 - Ignore the student area (Entrar com código de aluno): it needs a code from a real teacher.
+- Never send feedback ("Enviar feedback", "Opinião", "Reportar problema" or similar): the app talks to
+  the real server that real teachers use. Report problems only in your final report.
+- Never start a Pro trial, subscription or payment, and never tap "Entrar" or "Já tem conta?".
+- Always start with "Experimentar com exemplo" or "Criar a primeira turma": the data stays on this phone only.
 
 ## Start
 On the first screen you can choose "Criar a primeira turma" (empty app) or
